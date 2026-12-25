@@ -1,5 +1,9 @@
 # Python Marketing Campaign Analytics
 
+## Reproduce the analysis
+
+From the repository root in a Python virtual environment run `pip install -r requirements.txt`, then `jupyter lab Marketing_Strategy.ipynb`. Run the cells in order with [Campaign-Data.csv](Campaign-Data.csv) beside the notebook. Review [the summary](consolidated_summary.csv) and [ROI chart](ROI-Summary.png).
+
 ## Table of Contents
 1. [Introduction](#introduction)
 2. [Data Loading and Quality Assurance](#data-loading-and-quality-assurance)
@@ -15,7 +19,7 @@ Welcome to the "Python Marketing Campaign Analytics" project, where we delve int
 
 ### Background of the Dataset
 
-![Dataset Image Placeholder](business-scenario.jpg) <!-- Insert the path or link to the image -->
+![Campaign analysis graphic](business-scenario.jpg)
 
 The dataset covers three types of hospital accounts: big, medium, and small hospitals. Sales data includes both organic and inorganic revenue generated through various marketing channels such as phone calls, emails, flyers, and sales visits.
 
@@ -47,7 +51,7 @@ Moving forward, the project delves into exploratory data analysis (EDA) and stat
 
 The project concludes with the development of a comprehensive linear regression model and the identification of significant variables. The final recommendations section provides actionable insights, offering guidance on optimizing marketing strategies for achieving optimal sales across various hospital account types.
 
-![Dataset Image Placeholder](bettertactics.jpg) <!-- Insert the path or link to the image -->
-![Dataset Image Placeholder](ROI-Summary.png) <!-- Insert the path or link to the image -->
+![Campaign analysis graphic](bettertactics.jpg)
+![Campaign analysis graphic](ROI-Summary.png)
 
-From the analysis, we observe that many campaigns correlate with the amounts collected. The tactics that were able to derive the most significant return on investment are direct sales contact. More investments and emphasis should be placed on this strategy to improve sales. The table above shows more details. These visits might be more significant due to their position in the sales cycle. However, flyers were also significant in the amount collected. Synergy between these campaigns may need exploration.
+Direct sales contact is strongly associated with collections in this dataset. The timing of visits in the sales cycle could explain part of that relationship. Test the incremental effect of a visit or flyer before reallocating the marketing budget.
